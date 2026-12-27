@@ -31,7 +31,12 @@ JSW/
 | 分类 | 仓库 | 简介 |
 | :--- | :--- | :--- |
 | **世界观 / 创作** | **[Jamestonewang/JSW](https://github.com/Jamestonewang/JSW)**（本仓库） | 原创世界观设定集、创作试验田与个人仓库总索引 |
-| **足球 / 体育文化** | **[Jamestonewang/football-notes](https://github.com/Jamestonewang/football-notes)** | 足球文化、球队志与赛事历史笔记（含[切尔西恩怨录与文化笔记](https://github.com/Jamestonewang/football-notes/tree/main/chelsea/rivalries)） |
+| **足球** | **[Jamestonewang/football-notes](https://github.com/Jamestonewang/football-notes)** | 足球文化、球队志与赛事历史笔记（含[切尔西恩怨录与文化笔记](https://github.com/Jamestonewang/football-notes/tree/main/chelsea/rivalries)） |
+| **篮球** | **[Jamestonewang/basketball-notes](https://github.com/Jamestonewang/basketball-notes)** | NBA 球员志、经典季后赛编年、选秀考据与篮球文化随笔 |
+| **综合体育** | **[Jamestonewang/other-sports-notes](https://github.com/Jamestonewang/other-sports-notes)** | F1、UFC、日本赛马等其他体育赛事记录与观察 |
+| **游戏** | **[Jamestonewang/gaming-notes](https://github.com/Jamestonewang/gaming-notes)** | 叙事 RPG、开放世界、体育模拟与多人对战的通关感悟与评析 |
+| **学习与认知** | **[Jamestonewang/learning-notes](https://github.com/Jamestonewang/learning-notes)** | 跨学科长文深读、ZPD 认知拓展笔记与配套检验题归档 |
+| **影音书漫** | **[Jamestonewang/culture-notes](https://github.com/Jamestonewang/culture-notes)** | 音乐听感、电影拉片、动画剧评与读书笔记 |
 
 ---
 
